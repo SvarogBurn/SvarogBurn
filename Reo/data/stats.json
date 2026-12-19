@@ -1,0 +1,92 @@
+{
+ "login": "SvarogBurn",
+ "fetched": "2026-12-19",
+ "note": "placeholder until the GitHub Action runs",
+ "days": {},
+ "repos": [
+  {
+   "name": "donegeon",
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "commits": 0
+  },
+  {
+   "name": "computer-vision-experiment-1",
+   "language": "Jupyter Notebook",
+   "color": "#DA5B0B",
+   "commits": 0
+  },
+  {
+   "name": "MoveUs-database-infrastructure",
+   "language": "Python",
+   "color": "#3572A5",
+   "commits": 0
+  },
+  {
+   "name": "tf-idf-fake-news-detection",
+   "language": "Jupyter Notebook",
+   "color": "#DA5B0B",
+   "commits": 0
+  },
+  {
+   "name": "mineralogy-knowledge-graph",
+   "language": null,
+   "color": null,
+   "commits": 0
+  },
+  {
+   "name": "case-closed-custom-dataset-analysis",
+   "language": "Jupyter Notebook",
+   "color": "#DA5B0B",
+   "commits": 0
+  },
+  {
+   "name": "chatbot",
+   "language": "HTML",
+   "color": "#e34c26",
+   "commits": 0
+  },
+  {
+   "name": "valentnines-invite-2026",
+   "language": "HTML",
+   "color": "#e34c26",
+   "commits": 0
+  },
+  {
+   "name": "Recommending-Sports-Activities-by-Using-Machine-Learning-Methods-on-Synthetic-data",
+   "language": null,
+   "color": null,
+   "commits": 0
+  },
+  {
+   "name": "Odabir-mobitela",
+   "language": "Python",
+   "color": "#3572A5",
+   "commits": 0
+  },
+  {
+   "name": "MoveUs-Recommender-v1",
+   "language": "Python",
+   "color": "#3572A5",
+   "commits": 0
+  },
+  {
+   "name": "ProjectRemoteWorker",
+   "language": "R",
+   "color": "#198CE7",
+   "commits": 0
+  },
+  {
+   "name": "MoneyMap",
+   "language": "Python",
+   "color": "#3572A5",
+   "commits": 0
+  },
+  {
+   "name": "MojeFinancije",
+   "language": "Python",
+   "color": "#3572A5",
+   "commits": 0
+  }
+ ]
+}
