@@ -1,0 +1,37 @@
+name: card
+
+# Redraws the character card and the contributions box from GitHub stats once a day.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["Reo/tools/**", "Reo/assets/donegeon/**", ".github/workflows/card.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: card
+  cancel-in-progress: true
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Draw the card
+        env:
+          # A personal token (secret PROFILE_TOKEN, read-only) also counts private contributions; the default token sees public ones.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python Reo/tools/build.py
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Reo/assets/card.svg Reo/assets/contributions.svg Reo/data/stats.json
+          git diff --cached --quiet || { git commit -m "Update card" && git push; }

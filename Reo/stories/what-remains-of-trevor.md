@@ -1,6 +1,7 @@
 # What Remains of Trevor
 
-*A short story by Reo. About a seven-minute read.*
+*A short story by me :)*
+*5 minute read*
 
 ---
 

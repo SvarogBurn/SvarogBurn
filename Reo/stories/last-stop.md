@@ -1,6 +1,7 @@
 # The Last Stop
 
-*A short story by Reo. About a five-minute read.*
+*A short story by me :)*
+*2 minute read*
 
 ---
 
